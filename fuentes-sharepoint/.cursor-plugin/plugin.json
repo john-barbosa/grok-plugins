@@ -1,8 +1,8 @@
 {
   "name": "fuentes-sharepoint",
   "displayName": "Fuentes SharePoint",
-  "version": "0.3.1",
-  "description": "The Fuentes Firm's SharePoint connector for the Dataverse and PI Defense Team sites: browse, search, upload, edit in place, copy, move, and delete with confirmation. Each person signs in as themselves.",
+  "version": "0.4.0",
+  "description": "The Fuentes Firm's SharePoint connector for the Dataverse, PI Defense Team, Transactional (and its client subsites) and Commercial Litigation Team sites: browse, search, upload, edit in place, copy, move, and delete with confirmation (deletes always go to the site recycle bin). Each person signs in as themselves.",
   "author": { "name": "The Fuentes Firm" },
   "keywords": ["sharepoint", "microsoft 365", "documents", "upload"],
   "variables": {
